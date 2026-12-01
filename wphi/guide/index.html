@@ -67,7 +67,7 @@ HP バーや店の窓など、v6 のサーバの中でも新しい版でだけ�
     <ul><li><a href="#quest">依頼の欄</a>、<a href="#focus">入力欄とログの行き来、Esc</a></li></ul></li>
   <li><a href="#walk">歩く</a></li>
   <li><a href="#map">地図の表示</a>
-    <ul><li><a href="#target">対象と攻撃</a>、<a href="#auto-attack">自動攻撃</a>、<a href="#skills">武器の技</a>、<a href="#marks">目印</a>、<a href="#effects">地図の演出</a></li></ul></li>
+    <ul><li><a href="#target">対象と攻撃</a>、<a href="#auto-attack">自動攻撃</a>、<a href="#skills">武器の技</a>、<a href="#marks">目印</a>、<a href="#effects">地図の演出</a>、<a href="#recolor">キャラの色違い</a></li></ul></li>
   <li><a href="#log">ログ</a>
     <ul><li><a href="#log-size">ログの大きさ</a>、<a href="#log-filter">絞り込み</a>、<a href="#find">検索</a>、<a href="#log-save">保存とコピー</a></li></ul></li>
   <li><a href="#talk">発言と priv</a>
@@ -382,6 +382,24 @@ v6 のサーバが戦闘の行に添えて、攻撃した側と受けた側の�
 <p class="note">
 数字と文字の演出はログの文面から決めています。サーバによって文面が違うと、出ない演出があります。<br>
 位置を送らないサーバでは、ログの名前でキャラを探します。同じ名前のキャラが複数いる時は、自分に一番近いキャラに出します。
+</p>
+
+<h3 id="recolor">キャラの色違い</h3>
+<p>
+同じキャラグラを使う人や傭兵、住人を、名前ごとに髪・鎧・服などの色を変えて描きます。<br>
+色は名前だけで決まります。同じ名前ならどのパソコンでも、入り直しても同じ色です。
+</p>
+<p>
+色違いになるのは、世界を作った人が色違いを使うと決めた v6 の世界だけです。<br>
+キャラグラを書き換えるのではなく、描く時に色を変えます。元の絵の明るさと陰影はそのままで、色だけが変わります。
+</p>
+<figure>
+  <img class="pixel" src="images/recolor.png" alt="戦士、町の女、騎士、魔術師、天使、ダークエルフの絵を、元の絵、変える部位の塗り分け、6 つの名前の色違いで並べた表" width="1240" height="844" loading="lazy">
+  <figcaption>左から元の絵、変える部位 (赤が髪、青が鎧、水色が服)、名前 6 つの色違い。淡い髪は薄紫や水色、薄緑などの淡い色に、濃い髪は焦げ茶や濃紺などの濃い色に変わります</figcaption>
+</figure>
+<p class="note">
+色違いになるのは、WPHI に同梱のキャラグラのうち、人間、亜人、傭兵の絵です。動物や魔物、自分で入れたキャラグラは元の色のまま描きます。<br>
+v0.1.137 からの機能です。
 </p>
 
 <h2 id="log">7. ログ</h2>
